@@ -1,0 +1,8 @@
+build/
+*.elf
+*.map
+__pycache__/
+tests/.lgfx/
+tests/.obj/
+tests/shots/
+tests/render
